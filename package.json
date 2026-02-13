@@ -1,0 +1,22 @@
+{
+  "name": "deltahash-mining-bot",
+  "version": "1.0.0",
+  "description": "DeltaHash Testnet Auto Mining Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "deltahash",
+    "mining",
+    "bot",
+    "automation"
+  ],
+  "author": "Airdrop Insiders",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1",
+    "ws": "^8.16.0"
+  }
+}
