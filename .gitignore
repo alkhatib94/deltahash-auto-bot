@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+logs/
+data/
+*.key
+*.pem
+*.p12
+*.pub
+*.log

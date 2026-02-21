@@ -4,7 +4,9 @@
   "description": "DeltaHash Testnet Auto Mining Bot",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "start:dashboard": "node index.js",
+    "dev:pm2": "pm2 start ecosystem.config.cjs"
   },
   "keywords": [
     "deltahash",
@@ -17,6 +19,8 @@
   "dependencies": {
     "axios": "^1.6.5",
     "dotenv": "^16.3.1",
+    "express": "^5.2.1",
+    "proxy-agent": "^6.5.0",
     "ws": "^8.16.0"
   }
 }
